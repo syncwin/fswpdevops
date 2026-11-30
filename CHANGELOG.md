@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.3: 2026-11-30
+
+**Added**
+- Router `SKILL.md`: short "Owner rules" section (research first, queue requests, feature docs, confirmed names, branch from origin/main, no half-built features, paid spend and deploys need a yes, no CAPTCHA, decisions in docs, data and hosting apart from code).
+
 ## 0.9.2: 2026-11-23
 
 **Changed**
