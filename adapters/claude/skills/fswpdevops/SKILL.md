@@ -57,6 +57,19 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - **Triage runs once** at the start of Update, Add-on, and Core work (`fswpdevops-plan/references/detect_wp_project.md`).
 - **Never invent facts about the user's project.** Names, links, versions, and credentials not given are left out.
 
+## Owner rules
+
+- Research current official docs first (TinyFish for web), then plan, then build.
+- Queue every new request first; never drop the current work.
+- A feature ships with its feature doc (what, why, how, Tests) in the same change.
+- The owner confirms permanent names in a question box; ask all questions in a question box.
+- Branch from the latest origin/main.
+- Keep small WIP and bugfix items moving in parallel when files do not overlap; finish one feature before the next, no half-built features.
+- Paid spend, deploys and automations need the owner's yes.
+- Never solve a CAPTCHA.
+- Decisions go into the project's docs in the same chat.
+- Keep user data and hosting separate from code.
+
 ## Foundational, always applied
 
 Every build and maintenance skill applies these without being asked, because they are base-layer behavior rather than a domain:
