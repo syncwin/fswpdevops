@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.4: 2026-12-01
+
+**Changed**
+- `fswpdevops-maintain` and `fswpdevops-qa`: owner rule folded into existing lines (never alter approved or unnamed code; regression check of approved behaviours before release).
+
 ## 0.9.3: 2026-11-30
 
 **Added**

@@ -46,7 +46,7 @@ Every numbered scenario in the PRD (`fswpdevops-plan`) gets PASS, FAIL, or NOT R
 **By work type, add:**
 
 - **Theme:** every template type the PRD lists renders with real content and with empty content; editor and front end match; keyboard-only navigation works; theme switch away and back leaves no fatal.
-- **Update:** every item in the change brief's parity list re-checked and marked; upgrade from the previous version's stored data works; nothing outside the brief changed (diff read).
+- **Update:** every item in the change brief's parity list re-checked and marked (regression check: approved behaviours still work before release); upgrade from the previous version's stored data works; nothing outside the brief changed (diff read).
 - **Add-on:** host active and in range (works); host inactive (add-on stays quiet, shows a notice, no fatal); host below the supported version (refuses cleanly).
 - **Core patch:** the ticket's reproduction fails before and passes after; the relevant PHPUnit group passes; PHPCS clean on changed lines; see `fswpdevops-core`.
 
