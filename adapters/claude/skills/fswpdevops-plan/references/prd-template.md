@@ -13,7 +13,7 @@ Company name, product/plugin name, acronym, author, contributors, links (website
 New project or stack reconsidered: state the decision (admin-UI tier, JS tier) and why. Existing, unchanged project: state "unchanged from prior iteration" rather than re-deciding.
 
 ## 1c. Evidence
-The first eight rows of the evidence block (`fswpdevops/references/factory-workflow.md`): half-built items, already built, related feedback, decided and open, reused parts, foundations, docs, mockups (asked, answer, chosen option as link or file; else `no UI change`).
+The first eight rows of the evidence block (`fswpdevops/references/factory-workflow.md`): half-built items, already built, related feedback, decided and open, reused parts, foundations, docs, mockups (asked, answer, chosen option as link or file; else `no UI change` or `fix restores approved look`).
 
 ## 2. Goals / Non-goals
 Non-goals say what v1 will NOT do.

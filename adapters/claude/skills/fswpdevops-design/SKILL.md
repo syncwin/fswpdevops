@@ -14,7 +14,7 @@ Existing site (update, add-on, child theme, plugin UI on a live site): read its 
 Order of preference: core block with theme.json styling, then a block variation or style, then a pattern, then a custom block. Admin: core components and Settings API screens before custom React (`fswpdevops-plugin/references/admin-ui.md`). Name the gap before building custom.
 
 ## Workflow
-1. Read the UI block of the plan (audience, templates and patterns, content model, token source, a11y target, states). A line that cannot be filled: ask, do not guess. Design from the chosen mockup option; none asked yet for new or changed UI: `fswpdevops-plan`, Step 4, Mockups.
+1. Read the UI block of the plan (audience, templates and patterns, content model, token source, a11y target, states). A line that cannot be filled: ask, do not guess. Design from the chosen mockup option; none asked yet for new or visibly changed UI: `fswpdevops-plan`, Step 4, Mockups.
 2. Tokens first (`references/design-language.md`), then templates and patterns, then states, then admin screens.
 3. Reuse ladder: existing pattern or preset, adapt, build new; new items name the gap.
 4. One primary action per template or screen; clear next step.

@@ -50,6 +50,8 @@ Use the structured question tool when available (Claude Code: AskUserQuestion; c
 
 **Admin UI question (new plugins with an admin screen):** ask "React admin SPA vs native/BEM?" in the same round. Default is native; offer the React SPA only for an app-like admin (several interactive screens, real-time state, data tables, multi-step flows) and record the answer in the PRD. If React: follow `fswpdevops-plugin/references/modern-app-stack.md` (decision checklist first).
 
+**UI work:** ask about mockup options in the first round (Step 4, Mockups).
+
 ## Step 2: Competitive research
 
 Apply the router's Official first rule and cite the source for each choice. 2-3 leading products in the category (WordPress.org directory or SaaS). Capture table-stakes features, common complaints, and conventions worth matching. A handful of searches; 3-5 bullets in the document. Skip for Core patches; research the ticket history instead.
