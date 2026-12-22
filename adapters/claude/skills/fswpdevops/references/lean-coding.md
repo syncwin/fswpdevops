@@ -9,7 +9,7 @@ Read the task and the code it touches. List every place the change must reach: c
 ## The ladder (take the first rung that fully works)
 
 1. **Does it need to exist?** If the plan does not require it, skip it and say "skipped: X, add when Y". A vague request gets the smallest version that does the core job.
-2. **Reuse the project.** Search helpers, classes, hooks, options, blocks and patterns first. Prefer an existing plugin hook over a new one.
+2. **Reuse the project.** Search helpers, classes, hooks, options, blocks and patterns first. Prefer an existing plugin hook over a new one. UI parts follow the reuse ladder in `fswpdevops-design`, Workflow 3.
 3. **Core WordPress or PHP provides it.** Core before custom code: Settings API, `WP_List_Table`, `wp_remote_*`, transients, capabilities, REST, cron (Action Scheduler when installed), core blocks and patterns, `theme.json` instead of CSS, a documented filter instead of a fork. See `wordpress-shortcuts.md`.
 4. **An installed dependency provides it.** Never add one for a few lines; weigh size, maintenance, licence and directory rules.
 5. **One readable line.**
