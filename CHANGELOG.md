@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.0: 2026-12-22
+
+**Added**
+- `factory-workflow.md`: required evidence block for briefs and reports, and the parallel work split.
+
+**Changed**
+- Planning checks what is already built first and asks every decision the user owns, in more than one round when needed; templates carry the evidence rows and a foundations-first build order.
+- Review: duplicates, existing logic and missing evidence lines are Important and block; a self-review or review from memory is NOT RUN.
+- Third-party API keys must be encrypted or wp-config constants and masked everywhere.
+- QA "works" needs a flow list per control, a real-click run and a 360 px check; site-data figures rule covers plugin templates.
+- Router owner rules: progress reporting, one card per blocked item, snippet and role-trim pointer. Version and naming rules in `coding-standards.md`; shared-parts inventory in `DESIGN.md`.
+- Snippets use plugin foundations; no diagnostic writes to real posts, revision meta behaviour, no manual `do_action( 'init' )`; leftover worktrees and branches removed only with a yes.
+
 ## 0.9.4: 2026-12-01
 
 **Changed**

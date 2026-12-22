@@ -12,6 +12,9 @@ Company name, product/plugin name, acronym, author, contributors, links (website
 ## 1b. Technology stack
 New project or stack reconsidered: state the decision (admin-UI tier, JS tier) and why. Existing, unchanged project: state "unchanged from prior iteration" rather than re-deciding.
 
+## 1c. Evidence
+The first seven rows of the evidence block (`fswpdevops/references/factory-workflow.md`): half-built items, already built, related feedback, decided and open, reused parts, foundations, docs.
+
 ## 2. Goals / Non-goals
 Non-goals say what v1 will NOT do.
 
@@ -60,5 +63,5 @@ Every inferred detail, named so it can be corrected in one pass.
 |---|---|---|---|---|
 
 ## 16. Build plan
-bootstrap, lifecycle, security, domain, admin, front-end, i18n/distribution, gate, review, release.
+Foundations first: bootstrap, lifecycle, security, domain, admin, front-end, i18n/distribution, gate, review, release.
 ```

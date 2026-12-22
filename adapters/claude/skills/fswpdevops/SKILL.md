@@ -41,11 +41,11 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 
 ## Step 2: Sequence (never skip or reorder)
 
-1. **`fswpdevops-plan`**: triage the code (Update, Add-on, Core), one question round, research, PRD or change brief, the single approval gate. Includes the brand-prefix decision (`references/brand-naming.md`).
+1. **`fswpdevops-plan`**: check what is already built, triage the code (Update, Add-on, Core), question rounds, research, PRD or change brief, the single approval gate. Includes the brand-prefix decision (`references/brand-naming.md`).
 2. **Build skill** from the table. `references/lean-coding.md`, `references/coding-standards.md`, and `fswpdevops-security` are foundational and always applied. Load other role skills only for the domains the plan lists (`references/domain-map.md`).
 3. **`fswpdevops-qa`**: mechanical gate, tool checks, checklist, scenarios, scope check. Every result is PASS, FAIL, or NOT RUN; NOT RUN is never reported as a pass.
 4. **`fswpdevops-critic`** (only when the change has UI): read-only design and UX critique of rendered front end, block editor and admin screens, after the build and before the reviewer; structured findings with severity, evidence and fix. Builders fix what it finds.
-5. **`fswpdevops-review`**: independent read-only review. In Claude Code delegate to the `fswpdevops-code-review` agent so build reasoning stays out; without agents, run it as a separate pass and disclose it as a self-review.
+5. **`fswpdevops-review`**: independent read-only review. In Claude Code delegate to the `fswpdevops-code-review` agent so build reasoning stays out. A self-review does not count: with no separate reviewer, mark it NOT RUN and ask the user before merging.
 6. **Fix loop**: fix every Critical and Important finding from steps 3 to 5, then re-run 3 to 5 on the changed files only.
 7. **Ship**: `fswpdevops-release` when the target is a directory or a release; then deliver the zip, patch, or PR-ready diff with a short summary.
 
@@ -64,7 +64,10 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - A feature ships with its feature doc (what, why, how, Tests) in the same change.
 - The owner confirms permanent names in a question box; ask all questions in a question box.
 - Branch from the latest origin/main.
-- Keep small WIP and bugfix items moving in parallel when files do not overlap; finish one feature before the next, no half-built features.
+- Finish half-built items before new work; keep small WIP and bugfix items moving in parallel when files do not overlap. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
+- Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total (done = merged). A blocked item gets one card to the user while other work continues.
+- Write snippets on plugin foundations (prefix, hooks, escaping, no global state) so they can move into a plugin without a rewrite.
+- Snippets and role or admin-menu trims: WPnomy's house rules own them when it is installed. Without it: save snippets through the snippet plugin's own editor or REST route, never its model directly, and back up role capabilities first.
 - Paid spend, deploys and automations need the owner's yes.
 - Never solve a CAPTCHA.
 - Decisions go into the project's docs in the same chat.
@@ -83,7 +86,7 @@ Keep replies short: lead with the result, list decisions and open items only. Lo
 
 ## Degradation
 
-Works on claude.ai without a dependency system and often without PHP. The house-rules checks (`qa_check.md`, `theme_check.md`, `docs_gate.md` in `fswpdevops-qa/references/`) need no tools and always run. PHP-based checks report NOT RUN with the exact command the user can run. Live-site checks need a real WordPress and are NOT RUN elsewhere. Without agents, review runs as a disclosed self-review.
+Works on claude.ai without a dependency system and often without PHP. The house-rules checks (`qa_check.md`, `theme_check.md`, `docs_gate.md` in `fswpdevops-qa/references/`) need no tools and always run. PHP-based checks report NOT RUN with the exact command the user can run. Live-site checks need a real WordPress and are NOT RUN elsewhere. Without agents, the independent review is NOT RUN; a self-check may still run, labelled as such.
 
 ## Stable contract
 
@@ -109,4 +112,4 @@ External workflows may rely on these; they change only with an old-to-new mappin
 | `references/brand-naming.md` | The `sw` brand-acronym rule and its exceptions |
 | `references/github-foundation.md` | Reserved GitHub integration points (not implemented) |
 
-Finish with a scratchpad: request, work type, decisions, gate results, open items.
+Finish with a scratchpad: request, work type, decisions, gate results, open items, and the evidence block (`references/factory-workflow.md`).

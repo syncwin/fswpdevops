@@ -19,7 +19,7 @@ Always on during any build: `fswpdevops/references/lean-coding.md` (write less, 
 | Skill | Role |
 |---|---|
 | `fswpdevops` | Router: routing table picks the skill and sequences the rest |
-| `fswpdevops-plan` | Triage, one question round, research, PRD or change brief, one approval gate |
+| `fswpdevops-plan` | Triage, question rounds, research, PRD or change brief, one approval gate |
 | `fswpdevops-plugin` | New plugins: scaffold recipe and templates, lifecycle, data, REST, admin UI, front-end, i18n |
 | `fswpdevops-theme` | New themes: block, classic, child; scaffold recipe; theme.json, templates, patterns |
 | `fswpdevops-maintain` | Safe changes to existing plugins/themes; add-on structure and host compatibility |

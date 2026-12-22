@@ -1,6 +1,6 @@
 # Lean lens
 
-Purpose: make working code smaller and simpler without changing behavior. This is an optimization pass, not a release gate, so it does not use confidence scores and does not block shipping.
+Purpose: make working code smaller and simpler without changing behavior. This is an optimization pass, so it does not use confidence scores and its findings are advisory, with one exception: a duplicate of an existing shared part, block, pattern or helper, or logic that already exists, is an Important finding that blocks.
 
 Judge against the lean ladder (`fswpdevops/references/lean-coding.md`): for each finding name the higher rung that covers it, including core WordPress APIs before custom code and an existing plugin hook before a new one.
 

@@ -1,14 +1,15 @@
 ---
 name: fswpdevops-plan
-description: Use for the planning stage of Full-Stack WP DevOps. Planning stage of Full-Stack WP DevOps. Classifies the work (new plugin, new theme, update to an existing plugin or theme, add-on for another product, or WordPress Core patch), triages existing code with a bundled detection script, asks one round of essential questions, does competitive research, and produces one reviewable PRD or change brief with a single approval gate. Also covers Migration mode and multi-session handoff docs. Invoked by fswpdevops before any code is written; use directly for PRD, change-brief, or handoff-doc questions.
+description: Use for the planning stage of Full-Stack WP DevOps. Planning stage of Full-Stack WP DevOps. Classifies the work (new plugin, new theme, update to an existing plugin or theme, add-on for another product, or WordPress Core patch), triages existing code with a bundled detection script, asks every question the user must decide, does competitive research, and produces one reviewable PRD or change brief with a single approval gate. Also covers Migration mode and multi-session handoff docs. Invoked by fswpdevops before any code is written; use directly for PRD, change-brief, or handoff-doc questions.
 ---
 
 # FSWPDevOps Architect
 
-No code is written until this stage ends with an approved PRD or change brief. Goal: every decision made in one question round and one reviewable document, zero back-and-forth afterward.
+No code is written until this stage ends with an approved PRD or change brief. Goal: every decision made before approval, in one reviewable document.
 
 ## Step 0: Work type and triage
 
+- **Already built?** First search the code, merged PRs and branches, and compare queue and backlog files with the code. Finish a half-built item before planning new work.
 - Confirm the work type from `fswpdevops/references/work-types.md`: **New plugin**, **New theme**, **Update**, **Add-on**, **Core patch**.
 - **Update, Add-on, Core patch, or any unknown codebase:** follow the recipe `references/detect_wp_project.md` on `<path>` first (Read, Glob, Grep). It reports project type (plugin, theme, block theme, Core checkout, site, unknown), main file and header fields, version and minimum-version hints, tooling (Composer, npm, PHPCS, PHPStan, tests), and hooks/REST routes/blocks found. Quote the findings in the plan. The recipe only reads files.
 - Plugin- or theme-shaped requests count even without the word "plugin" or "theme" (post types, REST integrations, admin dashboards, custom templates, site-wide styling, anything needing activation or uninstall behavior). Single-shortcode tools delivered as FluentSnippets files belong to `wordpress-mini-app-builder`, not here.
@@ -27,9 +28,9 @@ Read them before writing code and check them against `fswpdevops-plugin/referenc
 - **Real conflict** (the document asks for something a house rule forbids, such as a security shortcut or naming scheme): name both sides plainly and ask which governs. Never quietly blend them.
 - A supplied PRD still goes through Step 4; it is not exempt.
 
-## Step 1: One round of essential questions
+## Step 1: Essential questions
 
-Use the structured question tool when available (Claude Code: AskUserQuestion; claude.ai: ask_user_input_v0); otherwise one compact numbered list. At most 3-4 questions, chosen by work type:
+Use the structured question tool when available (Claude Code: AskUserQuestion; claude.ai: ask_user_input_v0); otherwise one compact numbered list. List what is already decided, with sources, then ask everything the user must decide (more than one round for a large feature), starting with these by work type:
 
 | Work type | Ask about |
 |---|---|
@@ -39,11 +40,11 @@ Use the structured question tool when available (Claude Code: AskUserQuestion; c
 | Add-on | Host product and supported version range; what the add-on adds; what should happen if the host is missing |
 | Core patch | Ticket number or bug description; target component; whether a Trac ticket exists yet |
 
-Everything open-ended (field names, business rules, edge cases, working name) is inferred and listed under PRD "Assumptions", not asked. No second round unless the first round's answers created a genuinely blocking fork.
+"Assumptions" holds only low-risk details the user can correct at approval; anything the user must decide (field names, business rules, edge cases, working name) is asked. A decision made during the build is added to the PRD's Decisions log; the PRD is never rewritten unless the user asks.
 
 **Prefix/acronym:** for new plugin and new theme work, ask what short acronym or prefix the project's code should use; if the user has none, propose 2-3 candidates derived from the project's own name and let them choose. There is no built-in default and this tool's own name or brand is never used as a stand-in. Full rule, the exact question wording, and the exceptions (theme's 4-letter minimum, product slug vs. code prefix, reserved names): `fswpdevops/references/brand-naming.md`. Never `WP` or `Plugin` as a prefix. On Update and Add-on work, do not ask; keep the project's existing prefix. Default minimum versions: WordPress 6.4, PHP 7.4; raise only for a specific need (for example PHP 8.1 for enums). Confirm current requirements in the official docs when it matters.
 
-**Project information (same round, never a second):** company name, product name, author, contributors, and links (website, docs, support, repo). Ask only for what is not already stated. Never invent a missing value: an unstated link or contributor is left out of every generated file.
+**Project information (ask with the first round):** company name, product name, author, contributors, and links (website, docs, support, repo). Ask only for what is not already stated. Never invent a missing value: an unstated link or contributor is left out of every generated file.
 
 **Technology-stack decision:** for new work, decide admin-UI tier and JS tier before drafting the PRD (`fswpdevops-plugin/references/standards.md` section 2). For existing work, the existing stack stands unless there is a stated reason to change it.
 
