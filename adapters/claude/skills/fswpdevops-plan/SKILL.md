@@ -50,6 +50,8 @@ Use the structured question tool when available (Claude Code: AskUserQuestion; c
 
 **Admin UI question (new plugins with an admin screen):** ask "React admin SPA vs native/BEM?" in the same round. Default is native; offer the React SPA only for an app-like admin (several interactive screens, real-time state, data tables, multi-step flows) and record the answer in the PRD. If React: follow `fswpdevops-plugin/references/modern-app-stack.md` (decision checklist first).
 
+**UI work:** ask about mockup options in the first round (Step 4, Mockups).
+
 ## Step 2: Competitive research
 
 Apply the router's Official first rule and cite the source for each choice. 2-3 leading products in the category (WordPress.org directory or SaaS). Capture table-stakes features, common complaints, and conventions worth matching. A handful of searches; 3-5 bullets in the document. Skip for Core patches; research the ticket history instead.
@@ -65,6 +67,8 @@ Run front-end behavior through the 5-point JS-tier checklist (`fswpdevops-plugin
 ## Step 4: Approval gate (the only one)
 
 Present the document. Decisions are visible and already made; the user approves or corrects once. If the JS tier is Alpine, name it and get an explicit yes. No scaffolding or edits before approval; approved corrections are folded in first.
+
+**Mockups (UI work).** Before any new screen, page, flow or component, or any change that alters look or layout, ask in the Step 1 question box whether the user wants mockup options first. After a yes, make 2 to 3 options in Claude's design tool or as images and show them with the document: this same approval picks one, and only that one is built. Skip only for a bug fix or text correction that restores an approved look. No UI code before the answer and, after a yes, the choice. Record it in the `Mockups` evidence line.
 
 ## Migration mode
 
