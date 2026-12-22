@@ -10,7 +10,7 @@ Read-only judge. It never edits, rebuilds or re-plans; every finding names the o
 Position: after the build and the `fswpdevops-qa` gate, before `fswpdevops-review`. Skip when the change has no UI.
 
 ## Step 1: Standard and evidence
-- Standard: the plan or change brief (audience, templates and patterns, content model, token source, a11y target) and, for existing sites, the site's own design language (`fswpdevops-design`). No plan: say so and judge against `references/ux-rubric.md` only.
+- Standard: the plan or change brief (audience, templates and patterns, content model, token source, a11y target) and, for existing sites, the site's own design language (`fswpdevops-design`), and the chosen mockup option in the `Mockups` line: compare the result with it. No plan: say so and judge against `references/ux-rubric.md` only.
 - Evidence, best first: rendered screenshots (path, viewport, style variation), the running site or admin screen, then code (`path:line`). A code-only critique says so in the verdict.
 - Scope: the folder and plan given, never the build transcript. On a fix-loop re-run, only changed templates, patterns or screens.
 

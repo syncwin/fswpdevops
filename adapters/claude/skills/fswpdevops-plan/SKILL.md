@@ -66,6 +66,8 @@ Run front-end behavior through the 5-point JS-tier checklist (`fswpdevops-plugin
 
 Present the document. Decisions are visible and already made; the user approves or corrects once. If the JS tier is Alpine, name it and get an explicit yes. No scaffolding or edits before approval; approved corrections are folded in first.
 
+**Mockups (UI work).** Before any new screen, page, flow or component, or any change that alters look or layout, ask in the Step 1 question box whether the user wants mockup options first. After a yes, make 2 to 3 options in Claude's design tool or as images and show them with the document: this same approval picks one, and only that one is built. Skip only for a bug fix or text correction that restores an approved look. No UI code before the answer and, after a yes, the choice. Record it in the `Mockups` evidence line.
+
 ## Migration mode
 
 For rebuilding an existing plugin on a new stack. Before any code changes:

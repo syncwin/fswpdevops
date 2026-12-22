@@ -15,4 +15,4 @@ Fill every section; write "none" rather than leaving one blank.
 11. **Test plan**: scenarios with expected results (each becomes a PASS / FAIL / NOT RUN row in `fswpdevops-qa`), including a regression check for each parity item.
 12. **Assumptions and open questions**.
 13. **Delivery**: patch/diff, zip, or PR text; version bump and changelog line.
-14. **Evidence**: the first seven rows of the evidence block (`fswpdevops/references/factory-workflow.md`): half-built items, already built, related feedback, decided and open, reused parts, foundations, docs.
+14. **Evidence**: the first eight rows of the evidence block (`fswpdevops/references/factory-workflow.md`): half-built items, already built, related feedback, decided and open, reused parts, foundations, docs, mockups (asked, answer, chosen option as link or file; else `no UI change`).
