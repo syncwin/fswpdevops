@@ -46,7 +46,7 @@ Escape values you built yourself too. Never rely on "it was sanitized when saved
 - No `eval`, `create_function`, `extract` on input, `unserialize` on user-influenced data (use JSON), shell functions on input, or dynamic `include` from input.
 - Uploads: `wp_handle_upload` or `wp_check_filetype_and_ext`, size limits, never store in a web-executable path with a user-chosen extension.
 - Outbound requests from input use `wp_safe_remote_*`; redirects from input use `wp_safe_redirect`.
-- Secrets never live in source. Third-party API keys must be stored encrypted or as `wp-config.php` constants, never in plaintext, and are masked on every screen, route, export and log; no secret appears in an error message.
+- Secrets never live in source. Third-party API keys must be stored encrypted or as `wp-config.php` constants, never in plaintext, and are masked on every screen, route, export and log; no secret of any kind appears in a REST response, log or error message.
 - React admin SPA plugins: sodium encryption at rest, `composer audit` / `npm audit` every build, and `security.txt`; see `fswpdevops-plugin/references/modern-app-stack.md` section 8. Dependency licenses (no AGPL; MIT/Apache/BSD outside the WP-hooked core) per its licensing note.
 - Every PHP file that is not a class-only file starts with `defined( 'ABSPATH' ) || exit;`.
 

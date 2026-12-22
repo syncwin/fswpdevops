@@ -64,7 +64,7 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - A feature ships with its feature doc (what, why, how, Tests) in the same change.
 - The owner confirms permanent names in a question box; ask all questions in a question box.
 - Branch from the latest origin/main.
-- Finish half-built items before new work. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
+- Finish half-built items before new work; keep small WIP and bugfix items moving in parallel when files do not overlap. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
 - Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total (done = merged). A blocked item gets one card to the user while other work continues.
 - Write snippets on plugin foundations (prefix, hooks, escaping, no global state) so they can move into a plugin without a rewrite.
 - Snippets and role or admin-menu trims: WPnomy's house rules own them when it is installed. Without it: save snippets through the snippet plugin's own editor or REST route, never its model directly, and back up role capabilities first.
