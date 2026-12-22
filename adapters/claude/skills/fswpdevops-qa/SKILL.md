@@ -35,7 +35,7 @@ Tier 3 React admin SPA: also confirm the axe-core CI run, the manual accessibili
 
 ## 3. Scenario tests
 
-Every numbered scenario in the PRD (`fswpdevops-plan`) gets PASS, FAIL, or NOT RUN with evidence. Always include:
+Every numbered scenario in the PRD (`fswpdevops-plan`) gets PASS, FAIL, or NOT RUN with evidence. No "works" verdict for UI without a numbered flow list per control, a real-click run and a 360 px width check, on clean URLs (no cache-buster). Always include:
 
 - Fresh install with no prior options or tables: no notices or fatals.
 - Deactivate then reactivate: no duplicate schedules or options.

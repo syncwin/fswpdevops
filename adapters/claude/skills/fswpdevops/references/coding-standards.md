@@ -32,7 +32,7 @@ Automated check: PHPCS with the WordPress standard (`fswpdevops-ci`). Match the 
 
 ## Prefixing
 
-Everything global needs a unique prefix: functions, classes (or a namespace), constants, options, post meta and user meta keys, transients, script and style handles, hook names, REST namespaces, cron hooks, custom post type and taxonomy slugs, shortcode tags, block namespaces. Themes need at least four letters. Never `wp_`, `_`, or a common word.
+Everything global needs a unique prefix: functions, classes (or a namespace), constants, options, post meta and user meta keys, transients, script and style handles, hook names, REST namespaces, cron hooks, custom post type and taxonomy slugs, shortcode tags, block namespaces. Themes need at least four letters. Never `wp_`, `_`, or a common word. In existing code, match its naming patterns.
 
 ## PHP inline documentation
 
@@ -74,10 +74,10 @@ See `fswpdevops/references/accessibility.md`. Targets: WCAG 2.2 level AA for eve
 
 ## Documentation standard (single source; other skills link here)
 
-Every plugin, theme, add-on or Core-patch project this plugin builds has these files from the first scaffold and keeps them current. A change that touches code updates the matching docs in the same change, never later. The `fswpdevops-qa/references/docs_gate.md` recipe enforces it.
+Every plugin, theme, add-on or Core-patch project this plugin builds has these files from the first scaffold and keeps them current. A change that touches code updates the matching docs, and `AGENTS.md` where it is affected, in the same change, never later. The `fswpdevops-qa/references/docs_gate.md` recipe enforces it.
 
 - **`README.md` + `docs/`**: short. `README.md` = what it is, install, link to `docs/`. `docs/setup.md` (install, dev environment, tests), `docs/architecture.md` (files, hooks, data, extension points), `docs/ops.md` (build, release, config, troubleshooting, uninstall). WordPress.org `readme.txt` stays as well; its `== Changelog ==` mirrors released sections of `CHANGELOG.md`.
-- **`CHANGELOG.md`**: Keep a Changelog 1.1.0 + Semantic Versioning 2.0.0. Starts at `0.0.1`. Top section `## [Unreleased]`; released sections `## [X.Y.Z] - YYYY-MM-DD`; categories only `### Added`, `### Changed`, `### Deprecated`, `### Removed`, `### Fixed`, `### Security`. One line per user-visible change, written for users. Pre-1.0 (`0.y.z`) = beta. `1.0.0` only when the owner says so.
+- **`CHANGELOG.md`**: Keep a Changelog 1.1.0 + Semantic Versioning 2.0.0. Starts at `0.0.1`. Top section `## [Unreleased]`; released sections `## [X.Y.Z] - YYYY-MM-DD`; categories only `### Added`, `### Changed`, `### Deprecated`, `### Removed`, `### Fixed`, `### Security`. One line per user-visible change, written for users. A fix is a PATCH, a new feature a MINOR, a breaking change a MAJOR. Pre-1.0 (`0.y.z`) = beta. `1.0.0` only when the owner says so.
 - **`docs/features/`**: one file per feature, `docs/features/<feature-slug>.md` (slug = lowercase, hyphens; the folder under `includes/`, `inc/`, `src/`, `modules/`, `features/` or `blocks/`), plus `docs/features/README.md`, an index table:
 
   `| Feature | Status | Since | File |` (one row per feature; Status and Since equal the feature file's)

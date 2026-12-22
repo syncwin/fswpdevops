@@ -109,9 +109,9 @@ ever dynamic, never take them from user input directly.
   without the user's explicit ask — see `frontend-output.md` for
   the one sanctioned pattern (front-end Atomic Framework foundation assets, bundled
   locally, not CDN-loaded, for a real plugin).
-- Storing API keys/secrets in the database in plaintext if they're
-  high-sensitivity — prefer `wp-config.php` constants for anything like
-  a payment-gateway secret key, with the DB option as a fallback only.
+- Storing third-party API keys or secrets in the database in plaintext:
+  encrypt them or use `wp-config.php` constants, and mask them everywhere
+  (`SKILL.md`, checks for every change).
 
 ## 8. REST-specific: `permission_callback` is mandatory
 

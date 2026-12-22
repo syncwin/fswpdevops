@@ -41,7 +41,7 @@ Items marked (auto) are enforced by the `qa_check.md` recipe; confirm the script
 - [ ] Tier 3 only: two-surface overlay test passes; CI runs lint, axe, tests, `bun audit`; source ships in the zip (auto).
 
 ## Standards (fswpdevops-plugin references/standards.md)
-- [ ] Changelog: this iteration's changes are lines under `## [Unreleased]` (auto: `docs_gate.md`); a version bump happens only at a release (new feature = MINOR, fix = PATCH, breaking = MAJOR). No duplicate lines describing the same change.
+- [ ] Changelog: this iteration's changes are lines under `## [Unreleased]` (auto: `docs_gate.md`); a version bump happens only at a release (`fswpdevops/references/coding-standards.md`). No duplicate lines describing the same change.
 - [ ] If the version was bumped: header `Version`, the version constant, and `readme.txt` Stable tag all moved together (auto, `qa_check.md`), and a new changelog entry was opened for it.
 - [ ] Technology stack unchanged from the prior iteration unless a stated reason justified the change (industry standard conflict, technical constraint, requirement change) — check the PRD's section 1b against what was actually built.
 - [ ] No invented project metadata: every header/readme/about-screen field traces to something the user stated; anything unstated is absent, not a placeholder.

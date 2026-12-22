@@ -11,7 +11,8 @@ Review the code as a stranger would: read what is there, not how it was built. R
 
 1. List the files. Read the PRD or change brief if there is one, and flag anything shipped that it did not ask for. With no brief (third-party code, lean audit), skip this check instead of inventing scope.
 2. Identify the code type (plugin, theme, add-on, Core patch) and apply the lenses you were given: `security` and/or `quality` (`references/security-lens.md`, `references/quality-lens.md`), `lean` (`references/lean-lens.md`). Any combination is allowed. If `docs/review-rules.json` exists, also apply it (`references/project-rules.md`).
-3. Score each security/quality candidate 0-100 for confidence that it is a real defect in this code. Report only **80 and above**: Critical (90-100), Important (80-89). Drop style nits and anything a scanner already reports. Lean findings use their own format.
+   Whatever the lens, report as Important: a duplicate of an existing shared part, block, pattern or helper; logic that already exists elsewhere; a missing or empty evidence line, or new work started while a half-built item waits (`fswpdevops/references/factory-workflow.md`).
+3. Score each security/quality candidate 0-100 for confidence that it is a real defect in this code. Report only **80 and above**: Critical (90-100), Important (80-89). Drop style nits and anything a scanner already reports. Other lean findings use their own format and stay advisory.
 4. Security lens only: add **Unverified suspicions** (at most 5, one line each) for candidates scoring below 80 that a person should glance at. Missing a vulnerability costs more than an extra line.
 5. If nothing clears the bar, say what you checked and stop. No padding, no praise.
 
@@ -27,11 +28,11 @@ Fix: the smallest change that closes it
 
 ## Verdict
 
-Security/quality: one final line, `ship` or `fix first`, with the Critical and Important counts. Any Critical or Important security finding means `fix first` (it blocks release). Lean audit: the total lines and dependencies that would go if every finding were applied; no ship/fix-first verdict, because a lean audit is not a release gate.
+Security/quality: one final line, `ship` or `fix first`, with the Critical and Important counts. The verdict is `fix first` when a security, duplicate or evidence finding is Critical or Important; these block release and merge. Lean audit: the total lines and dependencies that would go if every finding were applied; no ship/fix-first verdict unless a duplicate blocks, because a lean audit of existing code is not a release gate.
 
 ## Independence
 
-This skill never reads the build transcript. In Claude Code the `fswpdevops-code-review` agent enforces that. Without agents, disclose the run as a self-review.
+This skill never reads the build transcript. In Claude Code the `fswpdevops-code-review` agent enforces that. A self-review or a review from memory is not the independent review: report that as NOT RUN.
 
 Merge gate for agent-written PRs (tests passed, review approved, scope matches the issue; the requester does not approve; optional holdout scenarios): `fswpdevops/references/factory-workflow.md`.
 
