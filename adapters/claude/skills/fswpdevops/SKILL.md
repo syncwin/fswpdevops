@@ -66,6 +66,7 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - Branch from the latest origin/main.
 - Finish half-built items before new work. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
 - Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total (done = merged). A blocked item gets one card to the user while other work continues.
+- Write snippets on plugin foundations (prefix, hooks, escaping, no global state) so they can move into a plugin without a rewrite.
 - Snippets and role or admin-menu trims: WPnomy's house rules own them when it is installed. Without it: save snippets through the snippet plugin's own editor or REST route, never its model directly, and back up role capabilities first.
 - Paid spend, deploys and automations need the owner's yes.
 - Never solve a CAPTCHA.

@@ -39,6 +39,7 @@ A loop where an agent builds and automated checks decide. Use it when an agent w
 - Default split: Agent 1 bugs, Agent 2 small, half-built and pending items, Agent 3 one major item. Own branch and worktree each, cut from the latest `origin/main`, no shared files, at most three at once, merged and checked together.
 - Before starting them, ask the user once in a question box: agents in this chat (default) or separate sessions.
 - When a version only waits for the user's test or release, the next version starts on its own branch; the waiting version takes only its own fixes.
+- After merges, list leftover worktrees and branches, back them up, and remove them only with a yes.
 
 ## Issue template
 
