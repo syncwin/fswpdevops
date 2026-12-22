@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2: 2026-12-23
+
+**Changed**
+- `fswpdevops-design`: the reuse ladder is now the atomic design rule, mapped to WordPress levels; `lean-coding.md` points to it.
+
 ## 0.10.1: 2026-12-23
 
 **Changed**
