@@ -3,7 +3,7 @@ name: fswpdevops
 description: Full-Stack WP DevOps - the entry point and router for the whole WordPress development lifecycle. Use whenever the user wants to build a custom theme (block or classic) or plugin, update or fix an existing theme or plugin, create an add-on for another product (WooCommerce extension, page-builder element, plugin extension), contribute a patch to WordPress Core, or review, secure, optimize, or ship WordPress code; also when they invoke /fswpdevops. Classifies the work, then sequences fswpdevops-plan, a build skill (fswpdevops-plugin, fswpdevops-theme, fswpdevops-maintain, fswpdevops-core), fswpdevops-qa, fswpdevops-critic (UI work), and fswpdevops-review, backed by role skills for security, blocks, APIs, performance, tooling, and release, on top of the always-applied lean-coding and coding-standards references this skill owns. Not for single-shortcode FluentSnippets tools (that is wordpress-mini-app-builder).
 ---
 
-# FSWPDevOps Developer (router)
+# FSWPDevOps (router)
 
 Router only. Each rule lives in the skill or reference that owns it. Everything is self-contained in `skills/`; there are no external skill dependencies. Official WordPress documentation is linked, not copied: `references/official-docs.md`.
 
@@ -65,7 +65,11 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - The owner confirms permanent names in a question box; ask all questions in a question box.
 - Branch from the latest origin/main.
 - Finish half-built items before new work; keep small WIP and bugfix items moving in parallel when files do not overlap. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
-- Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total (done = merged). A blocked item gets one card to the user while other work continues.
+- Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total, each counting what is built; final checks, merged, live, queued and not started are shown apart. A blocked item gets one card to the user while other work continues.
+- Foundations are finished, tested and released before work that depends on them starts.
+- Every feature can be turned off cleanly; a settings switch only where essential, and the user picks it.
+- Time goal: agree one for medium and large work; never cut testing, review or security to meet it.
+- At about 60% of the context, hand off to a new chat; never change the model inside a running chat.
 - Write snippets on plugin foundations (prefix, hooks, escaping, no global state) so they can move into a plugin without a rewrite.
 - Snippets and role or admin-menu trims: WPnomy's house rules own them when it is installed. Without it: save snippets through the snippet plugin's own editor or REST route, never its model directly, and back up role capabilities first.
 - Paid spend, deploys and automations need the owner's yes.

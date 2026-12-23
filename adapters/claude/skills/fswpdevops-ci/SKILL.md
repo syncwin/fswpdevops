@@ -3,7 +3,7 @@ name: fswpdevops-ci
 description: Use for WordPress development tooling in Full-Stack WP DevOps. Domain skill for WordPress development tooling in Full-Stack WP DevOps. Covers local environments (wp-env with Docker, WordPress Playground and Blueprints), command-line site operations (plugin and theme management, database export, search-replace, cron, scaffolding), coding standards and static analysis (PHPCS with WordPress standards, PHPStan with WordPress stubs), PHP and JS testing setup, and the @wordpress/scripts toolchain. Use when setting up, running, or automating a WordPress dev or test environment.
 ---
 
-# FSWPDevOps DevOps Engineer
+# FSWPDevOps Tooling
 
 Prefer the lightest tool that proves the claim. Any check you cannot run here is reported NOT RUN with the command the user can run (`fswpdevops-qa`).
 

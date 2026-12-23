@@ -3,7 +3,7 @@ name: fswpdevops-block
 description: Use for WordPress block editor work in Full-Stack WP DevOps. Domain skill for WordPress block editor work in Full-Stack WP DevOps. Covers building custom Gutenberg blocks (block.json, static and dynamic rendering, attributes, supports, InnerBlocks, variations, deprecations, block bindings), block patterns, and the Interactivity API (data-wp directives, stores, server-side state), with the @wordpress/scripts build workflow. Use for any custom block, pattern, or front-end interactivity in a plugin or theme.
 ---
 
-# FSWPDevOps Block Developer
+# FSWPDevOps Block
 
 Use core blocks first; write a custom block only when core blocks and patterns cannot express the requirement. Official references: Block Editor Handbook links in `fswpdevops/references/official-docs.md`. Check the minimum WordPress version for each API against the project's declared minimum.
 

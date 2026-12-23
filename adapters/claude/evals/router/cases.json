@@ -132,6 +132,10 @@
     {
       "prompt": "I need this done properly this week",
       "expected": "ask"
+    },
+    {
+      "prompt": "threat model the AI feature that drafts replies in my plugin",
+      "expected": "fswpdevops-security"
     }
   ]
 }

@@ -13,6 +13,8 @@ Plans, builds, updates, verifies, reviews and releases WordPress themes, plugins
 
 Then type `/fswpdevops` or ask to build, fix, test, review or release WordPress code. The `fswpdevops` skill is the router: it picks a skill from its routing table and sequences plan, build, QA gate, critique, independent review and release.
 
+Features that use AI follow `skills/fswpdevops-security/references/ai-guardrails.md`.
+
 The plugin is text only: no hooks, scripts or Python. What used to be scripts are recipes Claude follows with Read, Glob, Grep and Bash:
 
 | Recipe | Where |
