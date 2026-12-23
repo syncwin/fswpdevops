@@ -3,7 +3,7 @@ name: fswpdevops-release
 description: Use for release and distribution work in Full-Stack WP DevOps. Release and distribution role for Full-Stack WP DevOps. Prepares plugins and themes for shipping - the WordPress.org plugin directory guidelines and theme review requirements (verified against the official pages), required plugin and theme headers, readme.txt rules, versioning and tagging, packaging, changelog discipline, and private-distribution basics. Use when the target is WordPress.org, when checking distribution readiness, or before any release.
 ---
 
-# FSWPDevOps Release Manager
+# FSWPDevOps Release
 
 The published rules are authoritative and change; the summaries here were checked against the official pages on 2026-09-28 (plugin guidelines, theme review requirements, plugin header requirements, readme standard, theme style.css requirements). Before advising on a submission, re-open the pages in `fswpdevops/references/official-docs.md` and follow them where they differ.
 

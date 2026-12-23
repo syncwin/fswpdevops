@@ -22,7 +22,7 @@ A loop where an agent builds and automated checks decide. Use it when an agent w
 | Related feedback | earlier requests merged into this one, or "none" |
 | Decided and open | decisions with their source; open questions asked and answered (never assumed) |
 | Reused parts | `file:line` of each shared part reused, or the new shared part and its home |
-| Foundations | what this depends on, each one finished and tested, or "none" |
+| Foundations | what this depends on, each one finished, tested and released, or "none"; until then the dependent work does not start |
 | Docs | AGENTS.md, PRD and architecture doc read; result checked against them; what was updated |
 | Mockups | UI work: asked, the answer, the chosen option (link or file); else `no UI change` or `fix restores approved look` |
 | QA | each check PASS, FAIL or NOT RUN |

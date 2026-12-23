@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.0: 2026-12-24
+
+**Added**
+- `fswpdevops-security`: `references/ai-guardrails.md` for WordPress features that use AI, linked from the plan and review stages.
+- Router owner rules: foundations released first, features turn off cleanly, a time goal for medium and large work, hand off at about 60% of the context.
+
+**Changed**
+- Progress counts what is built and shows final checks, merged, live, queued and not started apart (was: done = merged).
+- Review stage and agent check each decided rule in the brief; one miss is not ready.
+- Skill titles are action titles; `AGENTS.md` names no fixed model.
+
 ## 0.10.2: 2026-12-23
 
 **Changed**

@@ -3,7 +3,7 @@ name: fswpdevops-security
 description: Use for the shared WordPress security baseline in Full-Stack WP DevOps. Shared WordPress security baseline for Full-Stack WP DevOps. The rules for validating and sanitizing input, escaping output by context, capability checks, nonces, prepared SQL, safe file handling, REST and AJAX authorization, and secrets, for plugins, themes, add-ons, and Core patches. Use whenever code reads request data, prints data, queries the database, handles uploads, or exposes an endpoint; loaded by the build, extend, and review skills.
 ---
 
-# FSWPDevOps Security Engineer
+# FSWPDevOps Security
 
 Security is not scaled down for small projects. Five habits cover most real vulnerabilities:
 
@@ -59,6 +59,10 @@ Escape values you built yourself too. Never rely on "it was sanitized when saved
 5. **Input and storage:** the five habits above on every entry point; sensitive options not autoloaded and not echoed in REST or logs.
 6. **Signed releases:** ship the zip with a SHA-256 checksum, built from a clean checkout of the tag (`fswpdevops-release`).
 7. **Gate:** any Critical or Important security finding blocks release until fixed or accepted in writing by the user.
+
+## AI features
+
+Code that sends data to an AI model, or lets an AI agent call an ability, also follows `references/ai-guardrails.md`.
 
 ## Depth
 

@@ -3,7 +3,7 @@ name: fswpdevops-plugin
 description: Use for the plugin build stage of Full-Stack WP DevOps. Plugin build stage of Full-Stack WP DevOps. House standards and code templates for real WordPress plugins (not shortcode snippets) - folder anatomy, activation/uninstall lifecycle, custom post types and tables, admin UI tiers, front-end output on the Atomic Framework, REST and cron, i18n, distribution, and the Tier 3 React admin stack - plus a scaffold script. Also the base structure for add-ons. Invoked by fswpdevops after an approved PRD; use directly for a specific plugin build pattern.
 ---
 
-# FSWPDevOps Plugin Developer
+# FSWPDevOps Plugin Build
 
 Executes an **approved PRD** (`fswpdevops-plan`). Prefix, distribution target, feature surface, and JS tier are already decided; do not re-ask. For each step, load the domain skill for the general procedure and this skill's reference for house depth, templates, and stricter rules. Precedence: `fswpdevops/references/precedence.md`.
 
