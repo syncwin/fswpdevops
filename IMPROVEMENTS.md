@@ -11,6 +11,7 @@ Format: date · idea · source
 - 2026-11-05 · AI+ contract adoption: when the plugin gets a contract.yaml, add evidence signals changelog_unreleased_updated, feature_docs_updated, feature_index_current, docs_gate_exit_code (rows of docs_gate.py) · User (docs standard)
 
 ## Done
+- 2026-12-26: building blocks, three groups per block, one order of work (bugs, half-built, new) - done in 0.12.0 - owner
 - 2026-12-23: atomic design rule for UI building and reuse - done in 0.10.2 - owner
 - 2026-12-23: ask about mockup options before UI work, with a Mockups evidence line - done in 0.10.1 - owner
 - 2026-12-22 · Enforcement round: evidence block, blocking duplicate and evidence findings, no self-review, ask every decision, key storage, QA click and 360 px proof, progress reporting · done in 0.10.0 · User (owner feedback)

@@ -62,6 +62,15 @@ Every inferred detail, named so it can be corrected in one pass.
 | # | Decision | Reason | Date | Changed later? |
 |---|---|---|---|---|
 
-## 16. Build plan
-Foundations first: bootstrap, lifecycle, security, domain, admin, front-end, i18n/distribution, gate, review, release.
+## 16. Building blocks
+In build order; the next block starts when the current one is built, tested and reviewed. Add rows as needed; a small job is one block.
+
+| Block | Holds | Depends on | The user can do when finished |
+|---|---|---|---|
+| 1. Foundation | bootstrap, lifecycle, security, data model | none | |
+| 2. Most crucial | | 1 | |
+| 3. Next most crucial | | | |
+| Last. Less crucial | | | |
+
+Inside each block: bugfixes, small items, major items. Order inside a block: domain, admin, front-end, i18n/distribution, gate, review. Release follows.
 ```

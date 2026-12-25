@@ -64,9 +64,9 @@ Read top to bottom. A row matches when any trigger phrase appears in the request
 - A feature ships with its feature doc (what, why, how, Tests) in the same change.
 - The owner confirms permanent names in a question box; ask all questions in a question box.
 - Branch from the latest origin/main.
-- Finish half-built items before new work; keep small WIP and bugfix items moving in parallel when files do not overlap. Parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
-- Status updates show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total, each counting what is built; final checks, merged, live, queued and not started are shown apart. A blocked item gets one card to the user while other work continues.
-- Foundations are finished, tested and released before work that depends on them starts.
+- Work comes from the current building block, in this order: known bugs in anything built, half-built items, new items; bugfixes, small and major items run side by side when files do not overlap. Nothing is left half-built; anything unfinished is labelled with exactly what is left. Blocks, parallel split and the evidence every brief and report carries: `references/factory-workflow.md`.
+- Status updates name the current block and what the user can already do, and show progress in plain words: a % and "x of y" for bug fixes, small items, major items and the total, each counting what is built; final checks, merged, live, queued and not started are shown apart. A blocked item gets one card to the user while other work continues.
+- Foundations are built, tested and reviewed before work that depends on them starts; the release may follow.
 - Every feature can be turned off cleanly; a settings switch only where essential, and the user picks it.
 - Time goal: agree one for medium and large work; never cut testing, review or security to meet it.
 - At about 60% of the context, hand off to a new chat; never change the model inside a running chat.
