@@ -9,7 +9,7 @@ No code is written until this stage ends with an approved PRD or change brief. G
 
 ## Step 0: Work type and triage
 
-- **Already built?** First search the code, merged PRs and branches, and compare queue and backlog files with the code. Finish a half-built item before planning new work.
+- **Already built?** First search the code, merged PRs and branches, and compare queue and backlog files with the code. Known bugs come first, then half-built items, then new work (`fswpdevops/references/factory-workflow.md`, Building blocks and order of work).
 - Confirm the work type from `fswpdevops/references/work-types.md`: **New plugin**, **New theme**, **Update**, **Add-on**, **Core patch**.
 - **Update, Add-on, Core patch, or any unknown codebase:** follow the recipe `references/detect_wp_project.md` on `<path>` first (Read, Glob, Grep). It reports project type (plugin, theme, block theme, Core checkout, site, unknown), main file and header fields, version and minimum-version hints, tooling (Composer, npm, PHPCS, PHPStan, tests), and hooks/REST routes/blocks found. Quote the findings in the plan. The recipe only reads files.
 - Plugin- or theme-shaped requests count even without the word "plugin" or "theme" (post types, REST integrations, admin dashboards, custom templates, site-wide styling, anything needing activation or uninstall behavior). Single-shortcode tools delivered as FluentSnippets files belong to `wordpress-mini-app-builder`, not here.
@@ -30,7 +30,7 @@ Read them before writing code and check them against `fswpdevops-plugin/referenc
 
 ## Step 1: Essential questions
 
-Use the structured question tool when available (Claude Code: AskUserQuestion; claude.ai: ask_user_input_v0); otherwise one compact numbered list. List what is already decided, with sources, then ask everything the user must decide (more than one round for a large feature), starting with these by work type:
+Use the structured question tool when available (Claude Code: AskUserQuestion; claude.ai: ask_user_input_v0); otherwise one compact numbered list. For a new plugin or theme, ask until you know exactly what the user wants to build; only then write the PRD. List what is already decided, with sources, then ask everything the user must decide (more than one round for a large feature), starting with these by work type:
 
 | Work type | Ask about |
 |---|---|
@@ -60,7 +60,7 @@ Apply the router's Official first rule and cite the source for each choice. 2-3 
 
 ## Step 3: The document
 
-- **New plugin, new theme:** PRD from `references/prd-template.md` (theme variant notes inside).
+- **New plugin, new theme:** PRD from `references/prd-template.md` (theme variant notes inside), with its building blocks table filled: Foundation, most crucial, next most crucial, less crucial. An update or add-on names its block; a small job is one block.
 - **Update, Add-on:** change brief from `references/change-brief-template.md`: current behavior, requested behavior, parity list (what must keep working), compatibility table, risks, test plan.
 - **Core patch:** ticket-first brief from `references/change-brief-template.md` plus the steps in `fswpdevops-core`.
 
@@ -68,9 +68,9 @@ Run front-end behavior through the 5-point JS-tier checklist (`fswpdevops-plugin
 
 ## Step 4: Approval gate (the only one)
 
-Present the document. Decisions are visible and already made; the user approves or corrects once. If the JS tier is Alpine, name it and get an explicit yes. No scaffolding or edits before approval; approved corrections are folded in first.
+A new plugin or theme PRD without its building blocks table is not ready for approval (a small job needs none). Present the document. Decisions are visible and already made; the user approves or corrects once. If the JS tier is Alpine, name it and get an explicit yes. No scaffolding or edits before approval; approved corrections are folded in first.
 
-**Mockups (UI work).** Before any new screen, page, flow or component, or any change that alters look or layout, ask in the Step 1 question box whether the user wants mockup options first. After a yes, make 2 to 3 options in Claude's design tool or as images and show them with the document: this same approval picks one, and only that one is built. Skip only for a bug fix or text correction that restores an approved look. No UI code before the answer and, after a yes, the choice. Record it in the `Mockups` evidence line.
+**Mockups (UI work).** Before any new screen, page, flow or component, or any change that alters look or layout, ask in the Step 1 question box whether the user wants mockup options first. After a yes, make 2 to 3 options in Claude's design tool or as images and show them with the document, saying which one you recommend and why: this same approval picks one or a mix, and only that is built. Skip only for a bug fix or text correction that restores an approved look. No UI code before the answer and, after a yes, the choice. Record it in the `Mockups` evidence line.
 
 ## Migration mode
 
